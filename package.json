@@ -1,6 +1,6 @@
 {
   "name": "@builds-stream/static-cms",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A simple static CMS that builds content into plain files for any static host.",
   "type": "module",
   "engines": {
