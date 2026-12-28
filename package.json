@@ -1,0 +1,44 @@
+{
+  "name": "@builds-stream/static-cms",
+  "version": "0.1.0",
+  "description": "A simple static CMS that builds content into plain files for any static host.",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "bin": {
+    "static-cms": "bin/cms.js"
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "cms.config.js",
+    "content/",
+    "templates/",
+    "public/",
+    "LICENSE",
+    "README.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/builds-stream/static-cms.git"
+  },
+  "homepage": "https://code.builds.stream/static-cms",
+  "bugs": {
+    "url": "https://github.com/builds-stream/static-cms/issues"
+  },
+  "scripts": {
+    "build": "node bin/cms.js build",
+    "dev": "node bin/cms.js dev",
+    "new": "node bin/cms.js new",
+    "test": "node --test",
+    "prepublishOnly": "npm test"
+  },
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@builds-stream/agentready": "^0.1.0"
+  }
+}

@@ -1,0 +1,7 @@
+<article class="article">
+<p class="eyebrow"><a href="{{site.base}}">{{site.title}}</a> / Article</p>
+<h1>{{post.title}}</h1>
+<p class="post-meta"><time datetime="{{post.date}}">{{post.date}}</time>{{#each post.tags}}<span>{{this}}</span>{{/each}}</p>
+<p class="article-deck">{{post.description}}</p>
+<div class="article-body">{{{post.html}}}</div>
+</article>

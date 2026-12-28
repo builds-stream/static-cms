@@ -1,0 +1,4 @@
+slug,title,date,status,description,tags,author,body_file,body
+hello-static-cms,Hello Static CMS,2026-12-01,published,Why this blog is static.,intro|static,,posts/hello-static-cms.md,
+second-post,A post written in the CSV,2026-12-10,published,Short posts can live in the sheet.,notes,,,"Short posts can go **right in the cell**."
+work-in-progress,Work in progress,2026-12-20,draft,Not visible yet.,,,,Draft text.
